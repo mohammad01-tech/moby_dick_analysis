@@ -109,7 +109,7 @@ A visual representation of the most dominant words based on frequency.
 
 ### 6. Bigram Analysis – Most Frequent Word Pairs
 
-![](images\bigrams.png)
+![](images/bigrams.png)
 
 - Frequent occurrence of whale-related bigrams (sperm whale, white whale, right whale) confirms that the novel is fundamentally centered around whaling, maritime life, and specifically the mythic whale Moby Dick.
 - Character-centric bigrams such as captain ahab, cried ahab, and captain peleg highlight the importance of leadership, obsession, and key personalities in driving the narrative.
